@@ -40,9 +40,6 @@ https://desafio-alura-amigo-secreto-o2up.vercel.app/
 
  -✅Adicionar som ou feedback visual ao sortear.
 
- ---
-## 👩‍💻 Projeto feito por
-<img src="[https://github.com/user-attachments/assets/e7c560e7-a683-42f6-8562-f162a12335b3)](https://www.instagram.com/_barbara_isa_?igsh=bmNldXVmM29mbXBr)" width="120" style="border-radius: 50%" alt="Foto de Barbara" />
-Barbara Isabella Gomes do Nascimento
+
 
 
